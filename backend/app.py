@@ -130,3 +130,4 @@ def chat(datos: Mensaje):
         return {
             "respuesta": "Lo siento, todavía soy una versión beta y no conozco ese tema."
         }
+        
